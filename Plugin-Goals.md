@@ -13,3 +13,18 @@ Protections for static blocks (cobblestone, wood, ect) will be controlled by two
 
 Protection for blocks that users interact with is significantly more command complex. Like the protection command for single static blocks a method involving a command followed by right clicking on the chest, door, ect the user wishes to protect with resource in hand is ideal, but not critical. There will be a command for private, public, and group protections. Private protections can be accessed only by the creator, Public protections can be accessed by anyone, and group protections can be accessed by user specified groups of people. The current implementation of this is that each user has a list to which they can add and remove names, when they create a group block everyone on their list can access it, more granular control with multiple lists per player would be welcome but are not essential. Database entries for non-staic blocks will require the username of the user, and the type of protection. In the case of a group protection the user list will also be needed. 
 
+
+## User information 
+
+When a user right clicks on any protected block a message should be shown, in the case of static blocks it should be formatted as such.
+
+block_type is [Poorly/decently/well/Excellently] reinforced with reinforcement_material 
+
+
+for user intractable blocks 
+
+
+door/chest/gate is [Poorly/decently/well/Excellently] locked with reinforcement_material 
+
+
+With Poorly=1%-25% of original Durability, Decently=26%-50%, Well=51%-75%, Excellently=76%-100%
