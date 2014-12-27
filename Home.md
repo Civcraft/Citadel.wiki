@@ -16,7 +16,6 @@
 * [Non Reinforceable Blocks](#non-reinforceable-blocks)
   * [Reinforcing crops](#reinforcing-crops)
 * [List of Commands](#list-of-commands)
-* [Source Code](#source-code)
 
 #Introduction
 
