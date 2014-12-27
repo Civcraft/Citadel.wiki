@@ -164,8 +164,6 @@ These are the blocks that can't be reinforced at all due to in-game limitations,
 * SUGAR_CANE_BLOCK
 * PORTAL
 * CAKE_BLOCK
-* PUMPKIN_STEM
-* MELON_STEM
 * VINE
 * NETHER_WARTS
 * ENDER_PORTAL
