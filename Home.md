@@ -115,13 +115,11 @@ By typing `/ctf public` or `/ctr public`, you can reinforce multiple blocks publ
 
 ## Insecure Mode
 
-Let's say I want to make a hopper that feeds into a factory (TODO link to factories) furnace. The factory furnace is publicly reinforced so that it can be used, but I don't want people to be able to access the _contents_ of my hopper. If I privately or group reinforce my hopper then it won't feed into the publicly reinforced furnace. 
+Items can move from publicly reinforced containers to privately reinforced containers, but to perform the other way around requires use of `/ctinsecure` on the hopper. 
+
+If you have a private or group reinforced container connected to a hopper that connects to a publicly reinforced container, then items will not move until /ctinsecure is toggled. 
 
 Type `/ctinsecure` or `/ctis` in chat and hit the reinforced _hopper_.
-
-This will make it so that the hopper will feed into publicly reinforced containers.
-
-> **Anti-Theft Mailbox System:** Now by combining public, insecure, and private reinforcements we can create a mailbox with a built in theft prevention system. Make the top chest publicly reinforced, /ctinsecure the hopper below the publicly reinforced chest, and privately reinforce the chest below that hopper. This system will make it so people can access the top chest, but not the hopper or the chest below. You can also swap out the private reinforcement with group if you want your friends to be able to access the bottom chest.
 
 # Cleaning Reinforcement Grief With Acid Blocks
 Reinforcement sounds all fine and dandy until a griefer decides it is easy to privately reinforce blocks within your home city. This is often called _reinforcement griefing_. Now, for stone reinforced blocks it is relatively easy to easy to clean up by simply breaking it with a diamond or gold pickaxe. However, cleaning up a block reinforced with iron or diamond takes forever, especially whenever numerous of them are scattered through. The solution is acid blocks.
