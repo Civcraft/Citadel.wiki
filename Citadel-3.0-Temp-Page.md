@@ -105,11 +105,7 @@ All the above is all fine and dandy, but what if you want to make a mailbox?
 
 The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is publicly reinforce it.
 
-Type `/ctpublic` or `/ctpu` in chat and hit the block with stone, iron, or diamond in hand. This will make the block reinforced, but accessible to public use. 
 
-By typing `/ctf public` or `/ctr public`, you can reinforce multiple blocks publicly. 
-
-> **Note:** Public reinforcement means that only the owner can modify the reinforcement, unlike group reinforcement. While anyone can use the publicly reinforced block, only the owner will be able to modify the reinforcement. Use **group reinforcement** for reinforcing anything except for items you explicitly want publicly usable. 
 
 ## Insecure Mode
 
@@ -173,16 +169,18 @@ If you built a farm with protected dirt/farmland/sand/soulsand, and you are goin
 
 |Name                                           |Usage                                          |Shortcut|
 | -------------                                 |--------------                                 |-------| 
+|Activate an Acid Block                         |/ctacid                                        |       |
 |Bypass Mode                                    |/ctbypass                                      |/ctb   |
 |Fortify Mode                                   |/ctfortify [security-level]                    |/ctf   |
 |-                                              |/ctfortify group <group-name> 	                |-      |
 |Reinforce Mode                                 |/ctreinforce [security-level]           	|/ctr   |
 |- 	                                        |/ctreinforce <group-name>                |-      |
-|Info Mode 	                                |/ctinfo 	                                |/cti   |
+|Info Mode 	                                |/ctinformation	                                |/cti   |
 |Toggle Modes Off                               |/ctoff 	                                |/cto   |
 |Possible Reinforcement Materials  	        |/ctmaterials 	                                | |
-|Help 	                                        |/help Citadel 	                                |       |
 |Insecure Mode†                                 |/ctinsecure 	                                |/ctis  | 
+|Help 	                                        |/help Citadel 	                                |       |
+
 
 >  † Command which enters the player into insecure-mode, similar to info-mode. Hitting reinforced blocks causes them to toggle their insecure flag. This only affects hopper transfers at the moment by overriding the security when the hopper is transferring from or into a less secure block. The source block of the item movement is the one for which this flag matters. 
 <> = mandatory [] = optional 
