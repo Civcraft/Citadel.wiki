@@ -9,6 +9,7 @@
       * [Supergroups](#supergroups)
       * [Subgroups](#subgroups) 
 * [Group Management](#group-management)
+  * [Listing Groups](#listing-groups)
   * [PlayerTypes](#playertypes)
     * [Permissions Breakdown](#permissions-breakdown)
     * [Editing PlayerType Permissions](#editing-playertype-permissions)
@@ -85,6 +86,10 @@ TODO: Feature not implemented yet
 TODO: jawa is a jerk
 
 # Group Management
+
+## Listing Groups
+
+Type `/nlgl page-number` to list groups you are on.
 
 ## PlayerTypes
 
