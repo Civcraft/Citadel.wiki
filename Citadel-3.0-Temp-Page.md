@@ -1,16 +1,17 @@
 # Table of Contents
 * [Introduction](#introduction)
 * [Tutorial to Using Citadel](#tutorial-to-using-citadel)
-  * [Private Reinforcement](#private-reinforcement)
-  * [Group Reinforcement](#group-reinforcement)
-    * [Group Ranks](#group-ranks)
-    * [Adding People to a Group](#adding-people-to-a-group)
-    * [Removing People from a Group](#removing-people-from-a-group)
-    * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
   * [Change Reinforcement Groups](#change-reinforcement-groups)
-  * [Password Groups](#password-groups)
-  * [Public Reinforcement](#public-reinforcement)
-  * [Insecure Mode](#insecure-mode)
+  * [Group Types](#group-types
+    * [Private](#private)
+      * [PlayerTypes](#playertypes)
+        * [Permissions Breakdown](#permissions-breakdown)
+      * [Adding People to a Group](#adding-people-to-a-group)
+      * [Removing People from a Group](#removing-people-from-a-group)
+      * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
+      * [Password Protected Groups](#password-protected-groups)
+    * [Public Reinforcement](#public-reinforcement)
+* [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
   * [Warm-Up Time](#warm-up-time)
 * [Non Reinforceable Blocks](#non-reinforceable-blocks)
@@ -35,33 +36,35 @@ You can reinforce almost any block that already has no reinforcements. A block c
 
 Before reinforcing, you will need to create a group. Citadel uses [NameLayer](https://github.com/Civcraft/NameLayer) groups, but we will go over it here.
 
-First type `/nlgc Group-Name Private`. This creates group that you can add reinforcements to that is also private. A private group means that only members of the group can access its reinforcements. Being the creator of the group makes you the group owner. 
-
-**Overview of Useful Citadel Commands:**
+* Type `nlgc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
 * Type `/ctr group-name` in chat and left or right click the block with stone, iron, or diamond in hand to reinforce it.
 * Type `/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
 * Type `/cti` in chat and punch a block to check if a block is reinforced.
-* Type `/ctb` in chat and and break the block to remove the reinforcement.
+* Type `/ctb` in chat and and break the block to remove the reinforcement. 
 * Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
 
 > **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken more damage, but by **right-clicking** with the tool in hand, the health will refresh.
 
+## Change Reinforcement Groups
+You can also change the group that existing reinforcements are on to another group long as you have the block BLOCKS permission (moderator or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
+
 ## Group Types
 
 ### Private
-Members of a group can access chests, doors, hoppers, droppers, and snitches.
 
 To reinforce to a group type `/ctr group group-name`. 
 Reinforcing to a group is similar to [private reinforcement](#private-reinforcement). This can also be applied to /ctf with `/ctf group group-name`.
 
-### PlayerTypes and their Default Permissions
+#### PlayerTypes
+
+PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
 
 1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS
 2. Admin - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
 3. Moderator - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
 
-#### Permissions Breakdown
+##### Permissions Breakdown
 
 |Permission Name|Function|
 |---|-------|
@@ -83,7 +86,7 @@ Reinforcing to a group is similar to [private reinforcement](#private-reinforcem
 
 >**Note:** An owner can not remove perms permissions from the owner player type.
 
-### Adding People to a Group
+#### Adding People to a Group
 
 In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
 
@@ -91,18 +94,15 @@ Type `/nlgip group-name player-type player-name` to invite someone to the group.
 
 The invited player will have to type `/nlga group-name` to accept the invitation. 
 
-### Removing People from a Group
+#### Removing People from a Group
 
 Use `/nlgrm group-name player-name` to remove someone from the group.
 
-### Listing People in a Group
+#### Listing People in a Group
 
 You can list the people in a group with `/nlglm group-name` or you could can show a specific player type with `/nlglm group-name player-type`.
 
-### Change Reinforcement Groups
-You can also change the group that existing reinforcements are on to another group long as you have the block BLOCKS permission (moderator or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
-
-## Passworded Groups
+#### Password Protected Groups
 
 Though restricting access through a private group is safer, it may not always be very convenient. An alternative is to make a create private group with a password. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
 
@@ -112,7 +112,7 @@ Type `/nlgj group-name password123` to join a passworded group.
 
 > **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
 
-## Public Reinforcement
+## Public
 
 All the above is all fine and dandy, but what if you want to make a mailbox?
 
@@ -120,7 +120,7 @@ The mailbox needs to be reinforced so a griefer can't break it easily, but publi
 
 Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
 
-## Insecure Mode
+# Insecure Mode
 
 Items can move from publicly reinforced containers to privately reinforced containers, but to perform the other way around requires use of `/ctinsecure` on the hopper. 
 
@@ -191,9 +191,5 @@ If you built a farm with protected dirt/farmland/sand/soulsand, and you are goin
 |Info Mode 	                                |/ctinformation	                                |/cti   |
 |Toggle Modes Off                               |/ctoff 	                                |/cto   |
 |Possible Reinforcement Materials  	        |/ctmaterials 	                                | |
-|Insecure Mode†                                 |/ctinsecure 	                                |/ctis  | 
+|Insecure Mode                                 |/ctinsecure 	                                |/ctis  | 
 |Help 	                                        |/help Citadel 	                                |       |
-
-
->  † Command which enters the player into insecure-mode, similar to info-mode. Hitting reinforced blocks causes them to toggle their insecure flag. This only affects hopper transfers at the moment by overriding the security when the hopper is transferring from or into a less secure block. The source block of the item movement is the one for which this flag matters. 
-<> = mandatory [] = optional 
