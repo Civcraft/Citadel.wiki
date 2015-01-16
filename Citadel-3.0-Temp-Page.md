@@ -54,14 +54,14 @@ Members of a group can access chests, doors, hoppers, droppers, and snitches.
 To reinforce to a group type `/ctr group group-name`. 
 Reinforcing to a group is similar to [private reinforcement](#private-reinforcement). This can also be applied to /ctf with `/ctf group group-name`.
 
-### Default PlayerTypes Permissions
+### PlayerTypes and their Default Permissions
 
 1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS
 2. Admin - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
 3. Moderator - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
 
-#### Permissions Break
+#### Permissions Breakdown
 
 |Permission Name|Function|
 |---|-------|
@@ -81,18 +81,23 @@ Reinforcing to a group is similar to [private reinforcement](#private-reinforcem
 |TRANSFER| Can transfer the group from one OWNER to another person. Does not affect other owners on the group|
 |CROPS|Allows access to reinforced crops|
 
+>**Note:** An owner can not remove perms permissions from the owner player type.
+
 ### Adding People to a Group
 
-In order to add someone to a group you must invite them _and_ specify their rank/permission level.
+In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
 
+Type `/nlgip group-name player-type player-name` to invite someone to the group. 
 
-Type `/nlgip group 
+The invited player will have to type `/nlga group-name` to accept the invitation. 
 
 ### Removing People from a Group
 
+Use `/nlgrm group-name player-name` to remove someone from the group.
 
-### Listing all Moderators or Members in a Group
-up.
+### Listing People in a Group
+
+You can list the people in a group with `/nlglm group-name` or you could can show a specific player type with `/nlglm group-name player-type`.
 
 ### Change Reinforcement Groups
 You can also change the group that existing reinforcements are on to another group long as you have the block BLOCKS permission (moderator or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
