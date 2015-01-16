@@ -4,16 +4,19 @@
   * [Change Reinforcement Groups](#change-reinforcement-groups)
   * [Group Types](#group-types)
     * [Private](#private)
-      * [PlayerTypes](#playertypes)
-        * [Permissions Breakdown](#permissions-breakdown)
-      * [Adding People to a Group](#adding-people-to-a-group)
-      * [Removing People from a Group](#removing-people-from-a-group)
-      * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
-      * [Password Protected Groups](#password-protected-groups)
     * [Public Reinforcement](#public-reinforcement)
     * [Group Nesting](#group-nesting)
       * [Supergroups](#supergroups)
-      * [Subgroups](#subgroups)    
+      * [Subgroups](#subgroups) 
+* Group Management
+  * [PlayerTypes](#playertypes)
+    * [Permissions Breakdown](#permissions-breakdown)
+  * [Adding People to a Group](#adding-people-to-a-group)
+    * [Joining a Group](#joining-a-group)
+    * [Leaving a Group)(#leaving-a-group)
+  * [Removing People from a Group](#removing-people-from-a-group)
+  * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
+  * [Password Protected Groups](#password-protected-groups)   
 * [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
   * [Warm-Up Time](#warm-up-time)
@@ -58,7 +61,26 @@ You can also change the group that existing reinforcements are on to another gro
 To reinforce to a group type `/ctr group group-name`. 
 Reinforcing to a group is similar to [private reinforcement](#private-reinforcement). This can also be applied to /ctf with `/ctf group group-name`.
 
-#### PlayerTypes
+## Public
+
+All the above is all fine and dandy, but what if you want to make a mailbox?
+
+The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is **publicly** reinforce it.
+
+Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
+
+## Group Nesting
+TODO: Feature not implemented yet
+
+### Supergroups
+TODO: Feature not implemented yet
+
+### Subgroups
+TODO: jawa is a jerk
+
+# Group Management
+
+## PlayerTypes
 
 PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
 
@@ -68,7 +90,7 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 4. Members - DOORS CHESTS
 5. Subgroup - TODO
 
-##### Permissions Breakdown
+### Permissions Breakdown
 
 |Permission Name|Function|
 |---|-------|
@@ -90,23 +112,29 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 
 >**Note:** An owner can always edit permissions, even if they remove perms permission for playertype owners. 
 
-#### Adding People to a Group
+## Adding People to a Group
 
 In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
 
 Type `/nlgip group-name player-type player-name` to invite someone to the group. 
 
+### Joining a group
+
 The invited player will have to type `/nlga group-name` to accept the invitation. 
 
-#### Removing People from a Group
+### Leaving a group
+
+TODO: Feature not implemented yet
+
+## Removing People from a Group
 
 Use `/nlgrm group-name player-name` to remove someone from the group.
 
-#### Listing People in a Group
+## Listing People in a Group
 
 You can list the people in a group with `/nlglm group-name` or you could can show a specific player type with `/nlglm group-name player-type`.
 
-#### Password Protected Groups
+## Password Protected Groups
 
 Though restricting access through a private group is safer, it may not always be very convenient. An alternative is to make a create private group with a password. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
 
@@ -116,22 +144,6 @@ Type `/nlgj group-name password123` to join a passworded group.
 
 > **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
 
-## Public
-
-All the above is all fine and dandy, but what if you want to make a mailbox?
-
-The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is **publicly** reinforce it.
-
-Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
-
-## Group Nesting
-TODO: jawa is a jerk
-
-### Supergroups
-TODO: jawa is a jerk
-
-### Subgroups
-TODO: jawa is a jerk
 # Insecure Mode
 
 Items can move from publicly reinforced containers to privately reinforced containers, but to perform the other way around requires use of `/ctinsecure` on the hopper. 
