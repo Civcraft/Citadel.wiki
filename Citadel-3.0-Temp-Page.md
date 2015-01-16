@@ -4,7 +4,7 @@
   * [Change Reinforcement Groups](#change-reinforcement-groups)
   * [Group Types](#group-types)
     * [Private](#private)
-    * [Public Reinforcement](#public-reinforcement)
+    * [Public](#public)
     * [Group Nesting](#group-nesting)
       * [Supergroups](#supergroups)
       * [Subgroups](#subgroups) 
@@ -68,7 +68,7 @@ You can also change the group that existing reinforcements are on to another gro
 To reinforce to a group type `/ctr group group-name`. 
 Reinforcing to a group is similar to [private reinforcement](#private-reinforcement). This can also be applied to /ctf with `/ctf group group-name`.
 
-## Public
+### Public
 
 All the above is all fine and dandy, but what if you want to make a mailbox?
 
@@ -76,13 +76,13 @@ The mailbox needs to be reinforced so a griefer can't break it easily, but publi
 
 Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
 
-## Group Nesting
+### Group Nesting
 TODO: Feature not implemented yet
 
-### Supergroups
+#### Supergroups
 TODO: Feature not implemented yet
 
-### Subgroups
+#### Subgroups
 TODO: jawa is a jerk
 
 # Group Management
