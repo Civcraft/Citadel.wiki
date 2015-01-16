@@ -11,6 +11,9 @@
       * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
       * [Password Protected Groups](#password-protected-groups)
     * [Public Reinforcement](#public-reinforcement)
+    * [Group Nesting](#group-nesting)
+      * [Supergroups](#supergroups)
+      * [Subgroups](#subgroups)    
 * [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
   * [Warm-Up Time](#warm-up-time)
@@ -63,6 +66,7 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 2. Admin - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
 3. Moderator - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
+5. Subgroup - TODO
 
 ##### Permissions Breakdown
 
@@ -84,7 +88,7 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 |TRANSFER| Can transfer the group from one OWNER to another person. Does not affect other owners on the group|
 |CROPS|Allows access to reinforced crops|
 
->**Note:** An owner can not remove perms permissions from the owner player type.
+>**Note:** An owner can always edit permissions, even if they remove perms permission for playertype owners. 
 
 #### Adding People to a Group
 
@@ -120,6 +124,14 @@ The mailbox needs to be reinforced so a griefer can't break it easily, but publi
 
 Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
 
+## Group Nesting
+TODO: jawa is a jerk
+
+### Supergroups
+TODO: jawa is a jerk
+
+### Subgroups
+TODO: jawa is a jerk
 # Insecure Mode
 
 Items can move from publicly reinforced containers to privately reinforced containers, but to perform the other way around requires use of `/ctinsecure` on the hopper. 
