@@ -38,6 +38,8 @@ You can reinforce almost any block that already has no reinforcements. A block c
 
 > **Note:** TNT only counts as one break on a reinforced block, but it does have area of effect damage so it does one block break on multiple blocks. Regardless, TNT is rather weak and too expensive to waste on griefing.
 
+> **Note:** Fire will destroy one reinforcement before it dies.
+
 # Tutorial to Using Citadel
 
 Before reinforcing, you will need to create a group. Citadel uses [NameLayer](https://github.com/Civcraft/NameLayer) groups, but we will go over it here.
