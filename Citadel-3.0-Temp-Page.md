@@ -27,14 +27,17 @@ Citadel allows you to make blocks difficult to break. When a block is reinforced
 | Iron          | 250           |
 | Diamond       | 1800          |
 
-You can reinforce almost all blocks. For a list of blocks that are not reinforceable see [non reinforceable Blocks](#non-reinforceable-blocks).
+You can reinforce almost any block that already has no reinforcements. A block can only possess one reinforcement. You can't reinforce a block with 72 stone to make it require 1800 breaks. You can reinforce almost all blocks. For a list of blocks that are not reinforceable see [non reinforceable Blocks](#non-reinforceable-blocks).
 
 > **Note:** TNT only counts as one break on a reinforced block, but it does have area of effect damage so it does one block break on multiple blocks. Regardless, TNT is rather weak and too expensive to waste on griefing.
 
 # Tutorial to Using Citadel
 
-You can reinforce almost any block that already has no reinforcements. A block can only possess one reinforcement. You can't reinforce a block with 72 stone to make it require 1800 breaks.
+Before reinforcing, you will need to create a group. Citadel uses [NameLayer](https://github.com/Civcraft/NameLayer) groups, but we will go over it here.
 
+First type `/nlgc GroupName Private`. This creates 
+
+**Overview of Useful Citadel Commands:**
 * Type `/ctr group-name` in chat and punch the block with stone, iron, or diamond in hand to reinforce it.
 * Type `/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
 * Type `/cti` in chat and punch a block to check if a block is reinforced.
@@ -170,35 +173,14 @@ If you built a farm with protected dirt/farmland/sand/soulsand, and you are goin
 
 |Name                                           |Usage                                          |Shortcut|
 | -------------                                 |--------------                                 |-------| 
-|Create Group 	                                |/ctcreate <group-name>                         |/ctc   |
-|Delete Group 	                                |/ctdelete <group-name>                         |/ctdel |
-|Group Info 	                                |/ctgroupinfo <group-name> 	                |/ctgi  |
-|Transfer Group                                 |/cttransfer <group-name> <target-player-name> 	|/ctt   |
-|Group Password (“null” disables password/join) |/ctpassword <group-name> <password>            |/ctpw  |
-|Add Moderator 	                                |/ctaddmod <group-name> <player-name> 	        |/ctam  |
-|Remove Moderator                               |/ctremovemod <group-name> <player-name>        |/ctrm  |
-|Allow Member                                   |/ctallow <group-name> <player-name>            |/cta   | 
-|Disallow Member                                |/ctdisallow <group-name> <player-name>         |/ctd   |
-|Join Group 	                                |/ctjoin <group-name> <group-password> 	        |/ctj   |
-|Leave Group 	                                |/ctleave <group-name>                          |/ctl   |
-|List Your Groups                               |/ctgroups                                      | /ctgs |
-|List Moderators of Your Group                  |/ctmoderators <group-name>                     |/ctmods|
-|List Members of Your Group                     |/ctmembers <group-name>                        |/ctm   |
 |Bypass Mode                                    |/ctbypass                                      |/ctb   |
 |Fortify Mode                                   |/ctfortify [security-level]                    |/ctf   |
 |-                                              |/ctfortify group <group-name> 	                |-      |
-|Group Mode 	                                |/ctgroup <group-name>                          |/ctg   |
 |Reinforce Mode                                 |/ctreinforce [security-level]           	|/ctr   |
-|- 	                                        |/ctreinforce group <group-name>                |-      |
-|Private Mode 	                                |/ctprivate 	                                |/ctpr  |
-|Public Mode                                    |/ctpublic 	                                |/ctpu  |
+|- 	                                        |/ctreinforce <group-name>                |-      |
 |Info Mode 	                                |/ctinfo 	                                |/cti   |
 |Toggle Modes Off                               |/ctoff 	                                |/cto   |
-|Possible Reinforcement Materials  	        |/ctmaterials 	                                |/ctmat |
-|Non Reinforceable 	                        |/ctnonreinforceable 	                        |/ctn   |
-|Reinforcements that are securable           	|/ctsecurable 	                                |/cts   |
-|Plugin Version 	                        |/ctversion 	                                |/ctv   |
-|Stats 	                                        |/ctstats 	                                |       |
+|Possible Reinforcement Materials  	        |/ctmaterials 	                                | |
 |Help 	                                        |/help Citadel 	                                |       |
 |Insecure Mode†                                 |/ctinsecure 	                                |/ctis  | 
 
