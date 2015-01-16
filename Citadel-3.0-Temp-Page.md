@@ -32,19 +32,14 @@ You can reinforce almost all blocks. For a list of blocks that are not reinforce
 > **Note:** TNT only counts as one break on a reinforced block, but it does have area of effect damage so it does one block break on multiple blocks. Regardless, TNT is rather weak and too expensive to waste on griefing.
 
 # Tutorial to Using Citadel
-##Private Reinforcement
-
-[Picture tutorial created by Aholderith](http://i.imgur.com/kHJVX.jpg)
 
 You can reinforce almost any block that already has no reinforcements. A block can only possess one reinforcement. You can't reinforce a block with 72 stone to make it require 1800 breaks.
 
-* Type `/ctr` in chat and punch the block with stone, iron, or diamond in hand to reinforce it.
-* Type `/ctf` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
+* Type `/ctr group-name` in chat and punch the block with stone, iron, or diamond in hand to reinforce it.
+* Type `/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
 * Type `/cti` in chat and punch a block to check if a block is reinforced.
-* Type `/ctb` in chat and then break the reinforced block twice. The first recovers the reinforcement material, the second recovers the block that was reinforced, though this may differ between materials.
+* Type `/ctb` in chat and to remove the reinforcement.
 * Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
-
-What does it mean to privately reinforce a block? Essentially, only you can access the block or modify its reinforcement. However, it is possible to reinforce a block to a group so that other people in the group can access it.
 
 > **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken damage, but by **right-clicking** with the tool in hand, the health will refresh.
 
