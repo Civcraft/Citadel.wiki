@@ -2,7 +2,7 @@
 * [Introduction](#introduction)
 * [Tutorial to Using Citadel](#tutorial-to-using-citadel)
   * [Change Reinforcement Groups](#change-reinforcement-groups)
-  * [Group Types](#group-types
+  * [Group Types](#group-types)
     * [Private](#private)
       * [PlayerTypes](#playertypes)
         * [Permissions Breakdown](#permissions-breakdown)
