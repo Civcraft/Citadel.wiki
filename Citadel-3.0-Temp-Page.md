@@ -11,12 +11,16 @@
 * [Group Management](#group-management)
   * [PlayerTypes](#playertypes)
     * [Permissions Breakdown](#permissions-breakdown)
+    * [Editing PlayerType Permissions](#editing-playertype-permissions)
   * [Adding People to a Group](#adding-people-to-a-group)
     * [Joining a Group](#joining-a-group)
     * [Leaving a Group](#leaving-a-group)
+    * [Transferring a Group](#transferring-a-group)
   * [Removing People from a Group](#removing-people-from-a-group)
   * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
   * [Password Protected Groups](#password-protected-groups)   
+  * [Merging Groups](#merging-groups)
+  * [Disabling or Deleting Groups](#disabling-or-deleting-groups)
 * [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
   * [Warm-Up Time](#warm-up-time)
@@ -87,8 +91,8 @@ TODO: jawa is a jerk
 PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
 
 1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS
-2. Admin - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
-3. Moderator - DOORS CHESTS BLOCKS MEMBERS CROPS
+2. Admins - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
+3. Moderators - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
 5. Subgroup - TODO
 
@@ -114,6 +118,18 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 
 >**Note:** An owner can always edit permissions, even if they remove perms permission for playertype owners. 
 
+### Editing PlayerType Permissions
+
+You can list the permissions of a PlayerType with `/nlglp group-name`.
+
+To add a permission to a PlayerType type `nlgmp group-name add PlayerType permission-name`. 
+
+You can also remove a permission from a PlayerType with `/nlgmp group-name remove PlayerType permission-name`.
+
+>**Example:** `/nlgmp Dr_Jawa_Farm add members crops
+>
+>This will allow members on the group to harvest crops that are reinforced to this group.
+
 ## Adding People to a Group
 
 In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
@@ -127,6 +143,10 @@ The invited player will have to type `/nlga group-name` to accept the invitation
 ### Leaving a group
 
 TODO: Feature not implemented yet
+
+### Transferring a Group
+
+If you own a group and would like to transfer ownership type `/nlgt group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
 
 ## Removing People from a Group
 
@@ -145,6 +165,17 @@ Type `/nlgc group-name private password123` to create a group with a password
 Type `/nlgj group-name password123` to join a passworded group.
 
 > **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
+
+## Merging Groups
+
+If you have multiple groups you would like to merge than you can do so with `/nlgm group-one group-to-merge-into-group1`.
+
+## Disabling or Deleting Groups
+If you would like to temporarily disable a group, then type `/nldg group-name`. To enable the group again, type `nldg group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. 
+
+If you would like to delete a group then type `nlgdg group-name`. Doing this will also discipline the group, which will disable it until after server restart.  
+
+>**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
 
 # Insecure Mode
 
