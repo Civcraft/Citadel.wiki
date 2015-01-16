@@ -43,9 +43,9 @@ You can reinforce almost any block that already has no reinforcements. A block c
 
 > **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken damage, but by **right-clicking** with the tool in hand, the health will refresh.
 
-## Group Reinforcement
+## Private Reinforcement
 
-The advantage of reinforcing to a group instead of privately reinforcing is that you can allow your friends to enter your house by simply adding them to a group. Members of a group can access chests, doors, hoppers, droppers, and snitches.
+Members of a group can access chests, doors, hoppers, droppers, and snitches.
 
 > **Note:** It is highly recommended to use group reinforcement for _everything_.
 
