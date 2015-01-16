@@ -8,7 +8,7 @@
     * [Group Nesting](#group-nesting)
       * [Supergroups](#supergroups)
       * [Subgroups](#subgroups) 
-* Group Management
+* [Group Management](#group-management)
   * [PlayerTypes](#playertypes)
     * [Permissions Breakdown](#permissions-breakdown)
   * [Adding People to a Group](#adding-people-to-a-group)
