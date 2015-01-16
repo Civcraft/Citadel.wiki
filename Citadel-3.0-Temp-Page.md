@@ -65,8 +65,9 @@ You can also change the group that existing reinforcements are on to another gro
 
 ### Private
 
-To reinforce to a group type `/ctr group group-name`. 
-Reinforcing to a group is similar to [private reinforcement](#private-reinforcement). This can also be applied to /ctf with `/ctf group group-name`.
+Type `nlgc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
+
+Private groups restrict access to those who are members of the group and have the permissions for them.
 
 ### Public
 
