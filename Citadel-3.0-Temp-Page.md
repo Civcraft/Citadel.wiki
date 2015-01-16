@@ -35,67 +35,75 @@ You can reinforce almost any block that already has no reinforcements. A block c
 
 Before reinforcing, you will need to create a group. Citadel uses [NameLayer](https://github.com/Civcraft/NameLayer) groups, but we will go over it here.
 
-First type `/nlgc GroupName Private`. This creates 
+First type `/nlgc Group-Name Private`. This creates group that you can add reinforcements to that is also private. A private group means that only members of the group can access its reinforcements. Being the creator of the group makes you the group owner. 
 
 **Overview of Useful Citadel Commands:**
-* Type `/ctr group-name` in chat and punch the block with stone, iron, or diamond in hand to reinforce it.
+* Type `/ctr group-name` in chat and left or right click the block with stone, iron, or diamond in hand to reinforce it.
 * Type `/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
 * Type `/cti` in chat and punch a block to check if a block is reinforced.
-* Type `/ctb` in chat and to remove the reinforcement.
+* Type `/ctb` in chat and and break the block to remove the reinforcement.
 * Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
 
-> **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken damage, but by **right-clicking** with the tool in hand, the health will refresh.
+> **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken more damage, but by **right-clicking** with the tool in hand, the health will refresh.
 
-## Private Reinforcement
+## Group Types
 
+### Private
 Members of a group can access chests, doors, hoppers, droppers, and snitches.
-
-> **Note:** It is highly recommended to use group reinforcement for _everything_.
-
-First step is to create a group.
-
-Type `/ctcreate group-name` to create a group or `/ctc` to create a group. The creator of the group will be the owner. Within groups there are three ranks.
 
 To reinforce to a group type `/ctr group group-name`. 
 Reinforcing to a group is similar to [private reinforcement](#private-reinforcement). This can also be applied to /ctf with `/ctf group group-name`.
 
-### Group Ranks
-1. Owner - The owner is the _only_ one that can add and remove moderators. The owner can do all of the below and can transfer ownership of the group to another individual.
-2. Moderator - The moderators can bypass reinforcements, change existing reinforcements, add and remove members, and reinforce to the group. Moderators can do all of the below. Moderators **can't** add other moderators. Only the owner can add more moderators.
-3. Members - Members can see all snitches in the group with /jalist (TODO: Link to relevant jukealert page), access snitch logs, open and close doors, open chests, open hoppers, and open droppers. Unlike owners and moderators, they can't reinforce to a group.
+### Default PlayerTypes Permissions
+
+1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS
+2. Admin - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
+3. Moderator - DOORS CHESTS BLOCKS MEMBERS CROPS
+4. Members - DOORS CHESTS
+
+#### Permissions Break
+
+|Permission Name|Function|
+|---|-------|
+|DOORS|Can open and close reinforced doors|
+|CHESTS|Can open and close reinforced chests|
+|BLOCKS|Can reinforce blocks to the group or bypass existing reinforced blocks|
+|ADMINS|Can add or remove admins|
+|MODS|Can add or remove mods|
+|MEMBERS|Can add or remove members|
+|PASSWORD|Can add or remove password to the group|
+|SUBGROUP|Can add subgroup|
+|PERMS|**Warning:** Can modify the permissions a PlayerType has|
+|DELETE|Can delete the group|
+|JOIN_PASSWORD|Can specify which PlayerType a player will be, when they join with a password|
+|MERGE|Can merge groups with another group they have MERGE permissions on|
+|LIST_PERMS|Can list the permissions of any PlayerType|
+|TRANSFER| Can transfer the group from one OWNER to another person. Does not affect other owners on the group|
+|CROPS|Allows access to reinforced crops|
 
 ### Adding People to a Group
-Type `/ctallow group-name player-name` or `/cta group-name player-name` to add a player to a group as a member.
 
-Type `/ctaddmod group-name player-name` or `/ctam group-name player-name` to add a player as a moderator.
+In order to add someone to a group you must invite them _and_ specify their rank/permission level.
 
-Type `/cttransfer group-name player-name` or `/ctt group-name player-name` to transfer ownership of a group to another player.
+
+Type `/nlgip group 
 
 ### Removing People from a Group
-If you find a player to be untrustworthy then you can remove them from the group or remove them from mod.
 
-Type `/ctremovemod group-name player-name` or `/ctrm group-name player-name` to demote a moderator to member. Requires owner rank within the group. 
-
-> **Note:** Removing a mod demotes them to member. To remove them from the group, follow up with /ctd or /ctdisallow.
-
-Type `/ctdisallow group-name player-name` or `/ctd groupname player-name` to remove a player from a group.
 
 ### Listing all Moderators or Members in a Group
-
-Type `/ctmoderators group-name` or `/ctmods group-name` to list all the moderators in a group.
-
-Type `/ctmembers group-name` or `/ctm group-name` to list all members of a group.
+up.
 
 ### Change Reinforcement Groups
-You can also change existing reinforcements from private or another group as long as you have moderator or owner by using `/ctr group group-name` and hitting it with your hand. You don't need any reinforcement materials in hand as it costs nothing to change groups.
+You can also change the group that existing reinforcements are on to another group long as you have the block BLOCKS permission (moderator or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
 
-## Password Groups
+## Passworded Groups
 
-Though restricting access through a whitelisted group is safer, it may not always be very convenient. An alternative is to make a password group. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
+Though restricting access through a private group is safer, it may not always be very convenient. An alternative is to make a create private group with a password. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
 
-Type `/ctpassword group-name password123` or `/ctpw group-name password123` to add a password to a group.
+Type `/nlgc group-name private password123` to create a group with a password
 
-Type `/ctjoin group-name password123` or `/ctj group-name password123` to join a passworded group.
+Type `/nlgj group-name password123` to join a passworded group.
 
 > **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
 
@@ -103,15 +111,15 @@ Type `/ctjoin group-name password123` or `/ctj group-name password123` to join a
 
 All the above is all fine and dandy, but what if you want to make a mailbox?
 
-The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is publicly reinforce it.
+The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is **publicly** reinforce it.
 
-
+Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
 
 ## Insecure Mode
 
 Items can move from publicly reinforced containers to privately reinforced containers, but to perform the other way around requires use of `/ctinsecure` on the hopper. 
 
-If you have a private or group reinforced container connected to a hopper that connects to a publicly reinforced container, then items will not move until /ctinsecure is toggled. 
+If you have a group reinforced container connected to a hopper that connects to a publicly reinforced container, then items will not move until /ctinsecure is toggled on the hopper. 
 
 Type `/ctinsecure` or `/ctis` in chat and hit the reinforced _hopper_.
 
