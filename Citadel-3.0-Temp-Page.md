@@ -13,7 +13,7 @@
     * [Permissions Breakdown](#permissions-breakdown)
   * [Adding People to a Group](#adding-people-to-a-group)
     * [Joining a Group](#joining-a-group)
-    * [Leaving a Group)(#leaving-a-group)
+    * [Leaving a Group](#leaving-a-group)
   * [Removing People from a Group](#removing-people-from-a-group)
   * [Listing all Moderators or Members of a Group](#listing-all-moderators-or-members-in-a-group)
   * [Password Protected Groups](#password-protected-groups)   
