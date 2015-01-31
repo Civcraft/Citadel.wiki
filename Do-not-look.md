@@ -1,7 +1,11 @@
 # Table of Contents
 * [Introduction](#introduction)
-* [Tutorial to Using Citadel](#tutorial-to-using-citadel)
-  * [Change Reinforcement Groups](#change-reinforcement-groups)
+* [Basics of Citadel](#basics-of-citadel)
+  * [Protecting Blocks](#protecting-blocks)
+    * [Change Reinforcement Groups](#change-reinforcement-groups)
+  * [Removing Protected Blocks](#removing-protected-blocks)
+  * [Checking if a Block is Reinforced](checking-if-a-block-is-reinforced)
+  * [Returning to Normal Mode](#returning-to-normal-mode)
 * [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
   * [Warm-Up Time](#warm-up-time)
@@ -25,30 +29,32 @@ You can reinforce almost any block that already has no reinforcements. A block c
 
 > **Note:** Fire will destroy one reinforcement before it dies.
 
-# Protecting Blocks
+# Basics of Citadel
 
-Before reinforcing, you will need to create a [group](https://github.com/Civcraft/NameLayer/wiki#creating-groups). See [NameLayer Creating Groups.](https://github.com/Civcraft/NameLayer/wiki#creating-groups)
+## Protecting Blocks
+
+Before reinforcing, you will need to create a [group](https://github.com/Civcraft/NameLayer/wiki#creating-groups). See [NameLayer Creating Groups](https://github.com/Civcraft/NameLayer/wiki#creating-groups).
 
 To protect a blocks that have already been placed, type `/ctr group-name` in chat and left or right click the block with stone, iron, or diamond in hand to reinforce it.
 
 **Recommended:** Reinforcing blocks one at a time is slow. If it highly recommended to automatically reinforce as you place blocks. You can do this by typing`/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
 
-## Removing Protected Blocks 
+### Change Reinforcement Groups
+You can also change the group that existing reinforcements are on to another group long as you have the block [BLOCKS](https://github.com/Civcraft/NameLayer/wiki#ranks-or-playertypes) permission (rank [moderator](https://github.com/Civcraft/NameLayer/wiki#ranks-or-playertypes) or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
+
+### Removing Protected Blocks 
 
 Type `/ctb` in chat and and break the block to remove the reinforcement. 
 
-## Checking if a Block is Reinforced
+### Checking if a Block is Reinforced
 
 Type `/cti` in chat and punch a block to check if a block is reinforced.
 
-## Returning to Normal Mode
+### Returning to Normal Mode
 
 Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
 
 > **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken more damage, but by **right-clicking** with the tool in hand, the health will refresh.
-
-## Change Reinforcement Groups
-You can also change the group that existing reinforcements are on to another group long as you have the block [BLOCKS](https://github.com/Civcraft/NameLayer/wiki#ranks-or-playertypes) permission (rank [moderator](https://github.com/Civcraft/NameLayer/wiki#ranks-or-playertypes) or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
 
 # Insecure Mode
 
