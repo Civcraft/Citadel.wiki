@@ -53,16 +53,14 @@ Reinforcement sounds all fine and dandy until a griefer decides it is easy to pr
 
 > **Example:** A diamond reinforced obsidian block has been placed in front of your door. You could sit there and wait while you mine it out or you could use an acid block. 
 
-Place a gold block underneath the obsidian and reinforce it to the same material (iron or diamond) as the block you wish to remove. Acid blocks have a warm-up time before you can activate them. Once the warp up time has passed, you at the acid block and type `/ctacid`. The block will pop leaving you with material you acid blocked, the gold block, and the material you reinforced the acid block with.
-
-> **Note:** In order to acid block a stone reinforced block, you must use an iron reinforced acid block.
+Place a gold block underneath the obsidian and reinforce it to the same as the block you wish to remove. Acid blocks have a warm-up time before you can activate them. Once the warm up time has passed, look at the acid block and type `/ctacid`. The block will pop leaving you with material you acid blocked, the gold block, and the material you reinforced the acid block with.
 
 ##Warm-Up Time
 |Material                     |Warm-up Time|
 |-----------------------------|------------|
+|Stone reinforced acid block  |10 minutes  |
 |Iron reinforced acid block   |6 hours     |
 |Diamond reinforced acid block|48 hours    |
-
 
 # Non Reinforceable Blocks
 
