@@ -90,7 +90,7 @@ TODO: jawa is a jerk
 
 ## Listing Groups
 
-Type `/nll page-number` to list groups you are on.
+Type `/nllg page-number` to list groups you are on.
 
 ## PlayerTypes
 
@@ -177,7 +177,7 @@ Type `/nlj group-name password123` to join a passworded group.
 If you have multiple groups you would like to merge than you can do so with `/nlm group-one group-to-merge-into-group1`.
 
 ## Disabling or Deleting Groups
-If you would like to temporarily disable a group, then type `/nldg group-name`. To enable the group again, type `nldg group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. 
+If you would like to temporarily disable a group, then type `/nldg group-name`. To enable the group again, type `/nldg group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. 
 
 If you would like to delete a group then type `/nldg group-name`. Doing this will also discipline the group, which will disable it until after server restart.  
 
