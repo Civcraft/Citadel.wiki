@@ -4,7 +4,7 @@
   * [Protecting Blocks](#protecting-blocks)
     * [Change Reinforcement Groups](#change-reinforcement-groups)
   * [Removing Protected Blocks](#removing-protected-blocks)
-  * [Checking if a Block is Reinforced](checking-if-a-block-is-reinforced)
+  * [Checking if a Block is Reinforced](#checking-if-a-block-is-reinforced)
   * [Returning to Normal Mode](#returning-to-normal-mode)
 * [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
