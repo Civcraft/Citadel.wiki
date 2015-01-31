@@ -25,15 +25,25 @@ You can reinforce almost any block that already has no reinforcements. A block c
 
 > **Note:** Fire will destroy one reinforcement before it dies.
 
-# Tutorial to Using Citadel
+# Protecting Blocks
 
-Before reinforcing, you will need to create a group. Citadel uses [NameLayer](https://github.com/Civcraft/NameLayer) groups, but we will go over it here.
+Before reinforcing, you will need to create a [group](https://github.com/Civcraft/NameLayer/wiki#creating-groups). See [NameLayer Creating Groups.](https://github.com/Civcraft/NameLayer/wiki#creating-groups)
 
-* Type `/ctr group-name` in chat and left or right click the block with stone, iron, or diamond in hand to reinforce it.
-* Type `/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
-* Type `/cti` in chat and punch a block to check if a block is reinforced.
-* Type `/ctb` in chat and and break the block to remove the reinforcement. 
-* Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
+To protect a blocks that have already been placed, type `/ctr group-name` in chat and left or right click the block with stone, iron, or diamond in hand to reinforce it.
+
+**Recommended:** Reinforcing blocks one at a time is slow. If it highly recommended to automatically reinforce as you place blocks. You can do this by typing`/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
+
+## Removing Protected Blocks 
+
+Type `/ctb` in chat and and break the block to remove the reinforcement. 
+
+## Checking if a Block is Reinforced
+
+Type `/cti` in chat and punch a block to check if a block is reinforced.
+
+## Returning to Normal Mode
+
+Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
 
 > **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken more damage, but by **right-clicking** with the tool in hand, the health will refresh.
 
