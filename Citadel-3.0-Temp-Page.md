@@ -65,7 +65,7 @@ You can also change the group that existing reinforcements are on to another gro
 
 ### Private
 
-Type `nlgc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
+Type `/nlc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
 
 Private groups restrict access to those who are members of the group and have the permissions for them.
 
@@ -75,7 +75,7 @@ All the above is all fine and dandy, but what if you want to make a mailbox?
 
 The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is **publicly** reinforce it.
 
-Type `/nlgc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
+Type `/nlc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
 
 ### Group Nesting
 TODO: Feature not implemented yet
@@ -90,7 +90,7 @@ TODO: jawa is a jerk
 
 ## Listing Groups
 
-Type `/nlgl page-number` to list groups you are on.
+Type `/nll page-number` to list groups you are on.
 
 ## PlayerTypes
 
@@ -126,13 +126,13 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 
 ### Editing PlayerType Permissions
 
-You can list the permissions of a PlayerType with `/nlglp group-name`.
+You can list the permissions of a PlayerType with `/nllp group-name`.
 
-To add a permission to a PlayerType type `nlgmp group-name add PlayerType permission-name`. 
+To add a permission to a PlayerType type `/nlmp group-name add PlayerType permission-name`. 
 
-You can also remove a permission from a PlayerType with `/nlgmp group-name remove PlayerType permission-name`.
+You can also remove a permission from a PlayerType with `/nlmp group-name remove PlayerType permission-name`.
 
->**Example:** `/nlgmp Dr_Jawa_Farm add members crops
+>**Example:** `/nlmp Dr_Jawa_Farm add members crops
 >
 >This will allow members on the group to harvest crops that are reinforced to this group.
 
@@ -140,11 +140,11 @@ You can also remove a permission from a PlayerType with `/nlgmp group-name remov
 
 In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
 
-Type `/nlgip group-name player-type player-name` to invite someone to the group. 
+Type `/nlip group-name player-type player-name` to invite someone to the group. 
 
 ### Joining a group
 
-The invited player will have to type `/nlga group-name` to accept the invitation. 
+The invited player will have to type `/nla group-name` to accept the invitation. 
 
 ### Leaving a group
 
@@ -152,34 +152,34 @@ TODO: Feature not implemented yet
 
 ### Transferring a Group
 
-If you own a group and would like to transfer ownership type `/nlgt group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
+If you own a group and would like to transfer ownership type `/nlt group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
 
 ## Removing People from a Group
 
-Use `/nlgrm group-name player-name` to remove someone from the group.
+Use `/nlrm group-name player-name` to remove someone from the group.
 
 ## Listing People in a Group
 
-You can list the people in a group with `/nlglm group-name` or you could can show a specific player type with `/nlglm group-name player-type`.
+You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nlglm group-name player-type`.
 
 ## Password Protected Groups
 
 Though restricting access through a private group is safer, it may not always be very convenient. An alternative is to make a create private group with a password. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
 
-Type `/nlgc group-name private password123` to create a group with a password
+Type `/nlc group-name private password123` to create a group with a password
 
-Type `/nlgj group-name password123` to join a passworded group.
+Type `/nlj group-name password123` to join a passworded group.
 
 > **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
 
 ## Merging Groups
 
-If you have multiple groups you would like to merge than you can do so with `/nlgm group-one group-to-merge-into-group1`.
+If you have multiple groups you would like to merge than you can do so with `/nlm group-one group-to-merge-into-group1`.
 
 ## Disabling or Deleting Groups
 If you would like to temporarily disable a group, then type `/nldg group-name`. To enable the group again, type `nldg group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. 
 
-If you would like to delete a group then type `nlgdg group-name`. Doing this will also discipline the group, which will disable it until after server restart.  
+If you would like to delete a group then type `/nldg group-name`. Doing this will also discipline the group, which will disable it until after server restart.  
 
 >**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
 
