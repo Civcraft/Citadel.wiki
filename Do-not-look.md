@@ -76,7 +76,6 @@ Place a gold block underneath the obsidian and reinforce it to the same as the b
 |-----------------------------|------------|
 |Stone reinforced acid block  |10 minutes  |
 |Iron reinforced acid block   |6 hours     |
-|Diamond reinforced acid block|48 hours    |
 
 # Non Reinforceable Blocks
 
