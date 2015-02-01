@@ -39,7 +39,7 @@ To protect a blocks that have already been placed, type `/ctr group-name` in cha
 
 **Recommended:** Reinforcing blocks one at a time is slow. If it highly recommended to automatically reinforce as you place blocks. You can do this by typing`/ctf group-name` in chat with stone, iron, or diamond in hand then right click to place blocks. This reinforces blocks as you place them for your convenience.
 
-If you want to create public reinforcements you need to create a public group.  Look at [NameLayer}((https://github.com/Civcraft/NameLayer/wiki#creating-groups) for this info.
+If you want to create public reinforcements you need to create a public group.  Look at [NameLayer](https://github.com/Civcraft/NameLayer/wiki#creating-groups) for this info.
 
 ### Change Reinforcement Groups
 You can also change the group that existing reinforcements are on to another group long as you have the block [BLOCKS](https://github.com/Civcraft/NameLayer/wiki#ranks-or-playertypes) permission (rank [moderator](https://github.com/Civcraft/NameLayer/wiki#ranks-or-playertypes) or above) by using `/ctr group-name` and right clicking on the block. You don't need any reinforcement materials as it costs nothing to change groups.
