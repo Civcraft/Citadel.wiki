@@ -6,6 +6,7 @@
   * [Removing Protected Blocks](#removing-protected-blocks)
   * [Checking if a Block is Reinforced](#checking-if-a-block-is-reinforced)
   * [Returning to Normal Mode](#returning-to-normal-mode)
+* [Containers, doors and pistons](#containers-doors-and-pistons)
 * [Insecure Mode](#insecure-mode)
 * [Cleaning Reinforcement Grief With Acid Blocks](#cleaning-reinforcement-grief-with-acid-blocks)
   * [Warm-Up Time](#warm-up-time)
@@ -57,6 +58,14 @@ Type `/cti` in chat and punch a block to check if a block is reinforced.
 Type `/cto` in chat to turn off citadel mode, allowing you to access blocks normally.
 
 > **Note:** When breaking a reinforced block, the breaks do not count against your tool health. For example: If I completely break a stone reinforced cobblestone block then only one break is counted against the pickaxe. Your client may show that the tool has taken more damage, but by **right-clicking** with the tool in hand, the health will refresh.
+
+# Containers, doors and pistons
+
+Containers including chests, furnaces, workbenches etc. are also protected by citadel by namelayer's ACCESS level. MEMBERS have access to containers and doors by default.
+
+When placing double chests it is preferrable to place both of them in fortify mode so that both reinforcements have to be broken. In reinforce mode you can only add one reinforcement to a double chest.
+
+Doors are also reinforced by requiring a member of the group to within short range (about 7 blocks). If a non-member is found nearer, or no member is found nearby, the door will not open. Note that this applies only to the door, buttons and redstone do not have any protection whatsoever.
 
 # Insecure Mode
 
