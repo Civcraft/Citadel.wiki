@@ -85,6 +85,7 @@ Place a gold block underneath the obsidian and reinforce it to the same as the b
 ##Warm-Up Time
 |Material                     |Warm-up Time|
 |-----------------------------|------------|
+|Stone reinforced acid block  |8 hours     |
 |Iron reinforced acid block   |6 hours     |
 |Diamond reinforced acid block|48 hours    |
 
