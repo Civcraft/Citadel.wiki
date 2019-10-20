@@ -14,7 +14,7 @@
   * [Reinforcing crops](#reinforcing-crops)
 * [List of Commands](#list-of-commands)
 
-#Introduction
+# Introduction
 
 Citadel allows you to make blocks difficult to break. When a block is reinforced, it must be broken many times before it is destroyed. The owner can bypass this, and can allow specific players to bypass it as well. There are three materials you can reinforce with: stone, iron ingots, and diamonds. The more expensive the material, the stronger the reinforcement, making it more difficult for griefers to break. You can reinforce almost any block. 
 
@@ -82,7 +82,8 @@ Reinforcement sounds all fine and dandy until a griefer decides it is easy to pr
 
 Place a gold block underneath the obsidian and reinforce it to the same as the block you wish to remove. Acid blocks have a warm-up time before you can activate them. Once the warm up time has passed, look at the acid block and type `/ctacid`. The block will pop leaving you with material you acid blocked, the gold block, and the material you reinforced the acid block with.
 
-##Warm-Up Time
+## Warm-Up Time
+
 |Material                     |Warm-up Time|
 |-----------------------------|------------|
 |Stone reinforced acid block  |8 hours     |
@@ -123,7 +124,7 @@ All crops are in the Non Reinforceable Block list, but their **underlying farmla
 If you built a farm with protected dirt/farmland/sand/soulsand, and you are going crazy because water does not break the crops, others cannot break it, or `/cti` keeps telling you that the crop is reinforced, then unprotect the farmland. The farmland and crops being unprotected is the price you pay for having a semiautomatic farm.
 
 
-#List of Commands
+# List of Commands
 
 |Name                                           |Usage                                          |Shortcut|
 | -------------                                 |--------------                                 |-------| 
